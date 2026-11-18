@@ -13,7 +13,7 @@ Push to `origin` only when Alex asks.
 More notes: `notes/work-log.md` (what's done, what's pending),
 `notes/thickness-investigation.md` (open LenZ investigation — no decision yet).
 KCut now lives in `C:\Users\Alex\Desktop\KOLE AI\` (moved 2026-11-14); read
-`..\CLAUDE.md` first, it indexes the whole workspace. Related: `..\kole-sketchup-plugin`
+`..\CLAUDE.md` first, it indexes the whole workspace. Related: `..\kole-sketchup-plugins`
 (its `CLAUDE.md` covers the shared SketchUp workflow; `notes/wishlist.md` has Alex's
 full pain-point list) and `C:\Users\Alex\Desktop\sketchup-mcp` (bridge for running Ruby in SketchUp).
 
@@ -43,7 +43,7 @@ full pain-point list) and `C:\Users\Alex\Desktop\sketchup-mcp` (bridge for runni
   `model.start_operation('…', true)` … `ensure model.abort_operation`, and check
   `model.modified?` afterwards. Check `Sketchup.active_model.title` first — the
   production file ("1115 Old Gulph Rd_PRODUCTION_10-27-26") has been open
-  instead of the test model before. Test model: `..\kole-sketchup-plugin\Old Gulph Testbed.skp` (mm units).
+  instead of the test model before. Test model: `..\kole-sketchup-plugins\Old Gulph Testbed.skp` (mm units).
 - **CRLF line endings.** Preserve them when editing. Five files show as
   modified only because of line endings — not real edits, leave them alone.
   Commit with `git -c core.autocrlf=true …`.

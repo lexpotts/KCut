@@ -6,6 +6,12 @@ materials, unless the shop is making them. It should match the boxes up with wha
 drawer order easy to produce. The 11 E 84th boxes were the first made this way and are behind the current
 models, but the design should handle them too.
 
+## How drawers and trays work (Alex, 2026-12-05)
+- The Tray model is the right component. It is **one component that switches between drawer and tray**.
+- The only difference is the scoop cut in the front. Recent drawer boxes already carry the scoop settings.
+- It only matters for ordering: **a box with a scoop is a tray, one without is a drawer** (SVW writes the scoop
+  as "Handpull w/ HP-A" or HP-E).
+
 ## What the evidence shows
 
 **11 E 84th** (`11 E 84_SHOPS - 8_6_26.skp`, KCut parts list from 2026-12-04's estimate run):
@@ -69,7 +75,7 @@ the real price (269 plain boxes; 153 more have options).
 - **Size:** the outside size of the box's own non-hardware geometry (its bounding box, in box axes),
   rounded to 1/16". It's used instead of LenX/LenY/LenZ, which are kept only as a fallback. The 11 E 84th
   check above is the test case.
-- **Type:** Drwr / Tray / Trash, a DC attribute (list).
+- **Type:** drawer or tray from the scoop setting (see above); trash, U-box and inserts are options.
 - **Cab:** the parent cabinet's CabNum (KCut already reads it for "CabNum - Name").
 - **Options:** SVW's option words (Trash cutout F/B or L/R, Handpull HP-A, Spice Tray, Cutlery, Logo,
   Unassembled…), as DC list attributes. Species and spec come from one attribute that names an SVW spec
@@ -107,7 +113,7 @@ the real price (269 plain boxes; 153 more have options).
 4. Price table file from `kole-prices` read by KCut.
 
 ## Decisions for Alex
-- Is the Tray Box the right level for the marker, and is a definition-level default OK?
+- ~~Is the Tray Box the right level?~~ Yes (Alex, 2026-12-05). Is a definition-level default OK?
 - Buy/Make per model on the "Drawers" material, or per job somewhere else?
 - Which DC attributes the boxes should carry (Type, options, spec) and their exact list values.
 - Size from the box geometry rather than LenX/LenY/LenZ?

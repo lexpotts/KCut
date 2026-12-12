@@ -1,7 +1,7 @@
 # CLAUDE.md — KCut, start here
 
 Handoff notes for Claude Code, exported 2026-11-05 from the claude.ai Project
-"Kole Sketchup plugin". Owner: Alex (git identity `Alex <lex.potsus@gmail.com>`).
+"Kole Sketchup plugin". Owner: Alex (git identity `Alex <alex@kolemade.com>`).
 
 KCut is Alex's fork of **OpenCutList** (he calls it "OCL"), the SketchUp
 cutlist/estimate plugin by L'Air du Bois. Upstream remote merges come from
@@ -48,7 +48,7 @@ full pain-point list) and `C:\Users\Alex\Desktop\sketchup-mcp` (bridge for runni
   modified only because of line endings — not real edits, leave them alone.
   Commit with `git -c core.autocrlf=true …`.
 - **Git identity is set in this repo's local config** (since 2026-11-18): author
-  `Alex <lex.potsus@gmail.com>`, committer `Kole-Agent <Alex+AI_Git@kolemade.com>`,
+  `Alex <alex@kolemade.com>`, committer `Kole-Agent <Alex+AI_Git@kolemade.com>`,
   so a plain `git -c core.autocrlf=true commit …` is right — no `-c user.name` needed.
   Don't change his global config. Commit trailer: `Co-Authored-By: Claude …`.
 - Add a TestUp test for each change (they run in an aborted operation).

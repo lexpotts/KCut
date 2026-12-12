@@ -6,7 +6,7 @@ Handoff notes for Claude Code, exported 2026-11-05 from the claude.ai Project
 KCut is Alex's fork of **OpenCutList** (he calls it "OCL"), the SketchUp
 cutlist/estimate plugin by L'Air du Bois. Upstream remote merges come from
 `upstream/master`; Alex's own work starts at `8112ad1db`.
-Remotes: `origin` = Alex's GitHub repo `https://github.com/lexpotts/KCut.git`
+Remotes: `origin` = the company GitHub repo `https://github.com/kole-made/KCut.git` (moved from `lexpotts` 2026-12-11; company GitHub user `KolePotts`)
 (`master` tracks it); `upstream` = OpenCutList (lairdubois) — never push there.
 Push to `origin` only when Alex asks.
 
